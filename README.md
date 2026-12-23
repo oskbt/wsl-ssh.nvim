@@ -8,7 +8,7 @@ Neovim 0.13 can edit on a remote machine over ssh, but not with the OpenSSH that
 With this plugin, Neovim for Windows runs the ssh in your WSL distribution instead. Neovim itself does not
 have to be installed in WSL.
 
-It works in the terminal, and in GUIs that support `:connect`.
+It works in the terminal, and in GUIs that support `:connect`, such as [wingnvim](https://github.com/oskbt/wingnvim).
 
 ## Requirements
 

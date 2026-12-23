@@ -8,7 +8,7 @@ Neovim 0.13 は ssh 越しに別のマシンで編集できますが、Windows �
 このプラグインを入れると、Windows の Neovim が代わりに WSL の ssh を実行します。WSL に Neovim を入れる必要は
 ありません。
 
-端末でも、`:connect` に対応した GUI でも使えます。
+端末でも、[wingnvim](https://github.com/oskbt/wingnvim) のような `:connect` に対応した GUI でも使えます。
 
 ## 必要なもの
 
